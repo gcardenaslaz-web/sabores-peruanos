@@ -6,6 +6,9 @@ dependencias ni proceso de compilación.
 
 ![Vista del proyecto](assets/img/hero.jpg)
 
+**🌐 Sitio publicado:** <https://gcardenaslaz-web.github.io/sabores-peruanos/>  
+**📦 Repositorio:** <https://github.com/gcardenaslaz-web/sabores-peruanos>
+
 ---
 
 ## ✨ Qué incluye
@@ -121,6 +124,10 @@ https://maps.google.com/maps?q=TU+DIRECCION&output=embed
 
 ## 🌐 Publicar gratis en GitHub Pages
 
+> Este proyecto ya está publicado en
+> <https://gcardenaslaz-web.github.io/sabores-peruanos/>. Los pasos siguientes
+> sirven si necesitas recrearlo o publicar una copia.
+
 ### Opción A — Desde la web de GitHub (sin instalar nada)
 
 1. Crea una cuenta en <https://github.com> si aún no tienes.
@@ -155,10 +162,15 @@ Luego activa GitHub Pages como en los pasos 5–8 de la opción A.
 
 ### Después de publicar
 
-Actualiza estas URLs con tu dirección real:
+El sitio ya está publicado en:
 
-- `index.html` → `<link rel="canonical">`, `og:url` y el JSON-LD (`"url"` e `"image"`).
-- README (opcional).
+```
+https://gcardenaslaz-web.github.io/sabores-peruanos/
+```
+
+Las URLs canónicas, Open Graph y los datos estructurados de `index.html` ya
+apuntan a esa dirección. Si más adelante usas un dominio propio, actualiza esas
+mismas etiquetas y la sección **Settings → Pages → Custom domain**.
 
 ---
 
