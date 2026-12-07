@@ -1,0 +1,19 @@
+# Archivos que no deben subirse al repositorio
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*~
+
+# Dependencias (por si más adelante agregas npm)
+node_modules/
+
+# Registros y temporales
+*.log
+npm-debug.log*
